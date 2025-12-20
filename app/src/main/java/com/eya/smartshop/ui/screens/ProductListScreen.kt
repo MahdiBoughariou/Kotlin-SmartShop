@@ -23,6 +23,7 @@ import coil.compose.AsyncImage
 import com.eya.smartshop.data.local.Product
 import com.eya.smartshop.viewmodel.ProductUiState
 import com.eya.smartshop.viewmodel.ProductViewModel
+import com.google.firebase.auth.FirebaseAuth
 
 /**
  * Écran principal affichant la liste des produits.
@@ -133,6 +134,14 @@ fun ProductListScreen(
                             Icon(
                                 Icons.Default.DeleteSweep,
                                 contentDescription = "Nettoyer et recharger",
+                                tint = MaterialTheme.colorScheme.onPrimary
+                            )
+                        }
+                        // Bouton Déconnexion
+                        IconButton(onClick = { FirebaseAuth.getInstance().signOut() }) {
+                            Icon(
+                                Icons.Default.Logout,
+                                contentDescription = "Déconnexion",
                                 tint = MaterialTheme.colorScheme.onPrimary
                             )
                         }

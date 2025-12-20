@@ -42,6 +42,7 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun SmartShopApp() {
     val auth = remember { FirebaseAuth.getInstance() }
+    // Initialiser directement avec l'état actuel de Firebase
     var isLoggedIn by remember { mutableStateOf(auth.currentUser != null) }
 
     // Écouter les changements d'état d'authentification
