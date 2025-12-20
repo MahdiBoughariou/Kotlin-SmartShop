@@ -1,7 +1,13 @@
 # 📱 SmartShop
 
 <p align="center">
-
+<img width="338" height="767" alt="image" src="https://github.com/user-attachments/assets/092a080b-ad68-447a-ad37-5dd371db3a73" />
+<img width="339" height="766" alt="image" src="https://github.com/user-attachments/assets/dc71a19d-6a96-422d-a673-4ab86c7ce762" />
+<img width="334" height="766" alt="image" src="https://github.com/user-attachments/assets/bcc96493-a37c-4544-92e0-e940d450db54" />
+<img width="343" height="766" alt="image" src="https://github.com/user-attachments/assets/10f5e678-91ef-46b7-984d-11c911bf400b" />
+<img width="342" height="767" alt="image" src="https://github.com/user-attachments/assets/56c153d6-3bf0-4f84-bf80-b1c2cc107435" />
+<img width="338" height="767" alt="image" src="https://github.com/user-attachments/assets/346ed8e5-4dba-47ab-9d0b-97317bae5400" />
+<img width="341" height="769" alt="image" src="https://github.com/user-attachments/assets/3fe6e54f-1b07-4ff7-b44d-39bf99628e22" />
 </p>
 
 **SmartShop** est une application Android moderne de gestion de stock/inventaire, développée avec **Kotlin** et **Jetpack Compose**. Elle permet de gérer un catalogue de produits avec synchronisation cloud via Firebase.
