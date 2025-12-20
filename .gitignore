@@ -25,3 +25,6 @@ key.properties
 
 # Logs
 *.log
+
+# Documentation privée
+explication.md
